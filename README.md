@@ -23,7 +23,7 @@ This is my solution to the [Nginx Log Analyser project](https://roadmap.sh/proje
 
 Create a shell script that reads the log file and provides the following information:
 - [x] Top 5 IP addresses with the most requests
-- [ ] Top 5 most requested paths
+- [x] Top 5 most requested paths
 - [ ] Top 5 response status codes
 - [ ] Top 5 user agents
 
