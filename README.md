@@ -25,7 +25,7 @@ Create a shell script that reads the log file and provides the following informa
 - [x] Top 5 IP addresses with the most requests
 - [x] Top 5 most requested paths
 - [x] Top 5 response status codes
-- [ ] Top 5 user agents
+- [x] Top 5 user agents
 
 Here is an example of what the output should look like:
 ```text
