@@ -9,7 +9,6 @@ This is my solution to the [Nginx Log Analyser project](https://roadmap.sh/proje
 - [Prerequisites](#prerequisites)
 - [How To Use](#how-to-use)
   - [Usage](#usage)
-  - [Examples](#examples)
 - [Author](#author)
 
 ## References
@@ -72,8 +71,6 @@ chmod +x nginx-log-analyser.sh
 ```
 
 ### Usage
-
-### Examples
 
 ## Author
 
