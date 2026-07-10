@@ -8,7 +8,6 @@ This is my solution to the [Nginx Log Analyser project](https://roadmap.sh/proje
 - [Project Requirements](#project-requirements)
 - [Prerequisites](#prerequisites)
 - [How To Use](#how-to-use)
-  - [Usage](#usage)
 - [Author](#author)
 
 ## References
@@ -65,12 +64,15 @@ cd roadmapsh-nginx-log-analyser
 ```bash
 chmod +x nginx-log-analyser.sh
 ```
-1. Run the script
-```bash
-./nginx-log-analyser.sh
-```
-
-### Usage
+2. Run the script
+   - Analyse the default log file:
+   ```bash
+   ./nginx-log-analyser.sh
+   ```
+   - Analyse a custom log file:
+   ```bash
+   ./nginx-log-analyser.sh /var/log/nginx/myapp-access.log
+   ```
 
 ## Author
 
